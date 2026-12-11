@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://sites.google.com/view/akshara-global-pu/home",
+      "permanent": true
+    }
+  ]
+}
